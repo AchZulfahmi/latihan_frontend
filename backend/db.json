@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "User Demo",
+      "email": "demo@example.com",
+      "password": "123456"
+    },
+    {
+      "id": 1762358149562,
+      "name": "user demo2",
+      "email": "demo2@example.com",
+      "password": "123456"
+    },
+    {
+      "id": 1762359292055,
+      "email": "demo3@example.com",
+      "password": "123456"
+    },
+    {
+      "id": 1762359292056,
+      "name": "User",
+      "email": "demo4@example.com",
+      "password": "1234567"
+    },
+    {
+      "id": 1762359292057,
+      "name": "User Demoo",
+      "email": "demoo@example.com",
+      "password": "123456"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "title": "Smartphone Galaxy X12",
+      "description": "Ponsel pintar dengan layar AMOLED 6.5 inci, kamera 64MP, dan baterai tahan hingga 2 hari pemakaian."
+    },
+    {
+      "id": 2,
+      "title": "Laptop ProBook 15",
+      "description": "Laptop berlayar 15 inci dengan prosesor Intel i7, RAM 16GB, dan SSD 512GB. Ideal untuk kerja dan desain."
+    },
+    {
+      "id": 3,
+      "title": "Smart TV 50 Inch 4K UHD",
+      "description": "Televisi pintar beresolusi 4K dengan fitur Netflix dan YouTube bawaan serta koneksi Wi-Fi cepat."
+    },
+    {
+      "id": 4,
+      "title": "Headset Gaming RGB",
+      "description": "Headset dengan suara bass mendalam, mikrofon fleksibel, dan lampu RGB dinamis untuk pengalaman gaming maksimal."
+    },
+    {
+      "id": 5,
+      "title": "Kamera Mirrorless ZM10",
+      "description": "Kamera mirrorless ringan dengan sensor 24MP, perekaman video 4K, dan konektivitas Wi-Fi."
+    },
+    {
+      "id": 6,
+      "title": "Smartwatch FitBand 3",
+      "description": "Jam tangan pintar dengan sensor detak jantung, pelacak tidur, dan notifikasi pesan real-time."
+    },
+    {
+      "id": 7,
+      "title": "Speaker Bluetooth Mini",
+      "description": "Speaker portabel dengan suara jernih dan baterai tahan hingga 12 jam. Dilengkapi fitur waterproof."
+    },
+    {
+      "id": 8,
+      "title": "Powerbank FastCharge 20000mAh",
+      "description": "Powerbank berkapasitas besar dengan dua port USB dan dukungan pengisian cepat 18W."
+    },
+    {
+      "id": 9,
+      "title": "Drone AirView 720P",
+      "description": "Drone ringan dengan kamera 720p, kontrol jarak jauh hingga 100 meter, dan fitur auto take-off."
+    },
+    {
+      "id": 10,
+      "title": "Xiaomi XYZ",
+      "description": "Flagship Killer"
+    },
+    {
+      "id": 11,
+      "title": "Oppo",
+      "description": "Hp oppo iki"
+    }
+  ]
+}
